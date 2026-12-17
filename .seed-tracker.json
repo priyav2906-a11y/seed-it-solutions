@@ -52,8 +52,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.14-ascii-code-to-character",
       "lastSolvedAt": "2026-12-17T15:20:21.242Z"
+    },
+    "Q0.20": {
+      "questionId": "Q0.20",
+      "title": "Print Newline Escape Literal",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.20-print-newline-escape-literal",
+      "lastSolvedAt": "2026-12-17T15:20:28.317Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T15:20:21.242Z"
+  "lastSynced": "2026-12-17T15:20:28.317Z"
 }
