@@ -13,8 +13,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.1-print-formatted-welcome-message",
       "lastSolvedAt": "2026-12-16T10:37:39.979Z"
+    },
+    "Q0.16": {
+      "questionId": "Q0.16",
+      "title": "Zero Padded Integer Formatting",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.16-zero-padded-integer-formatting",
+      "lastSolvedAt": "2026-12-17T15:15:25.699Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-16T10:37:39.979Z"
+  "lastSynced": "2026-12-17T15:15:25.699Z"
 }
