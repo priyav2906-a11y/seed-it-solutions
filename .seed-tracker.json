@@ -65,8 +65,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.20-print-newline-escape-literal",
       "lastSolvedAt": "2026-12-17T15:20:28.317Z"
+    },
+    "Q0.39": {
+      "questionId": "Q0.39",
+      "title": "Day of Week from Number",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.39-day-of-week-from-number",
+      "lastSolvedAt": "2026-12-18T16:47:38.649Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T15:20:28.317Z"
+  "lastSynced": "2026-12-18T16:47:38.649Z"
 }
