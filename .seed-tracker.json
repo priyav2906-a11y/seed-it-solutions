@@ -78,8 +78,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.39-day-of-week-from-number",
       "lastSolvedAt": "2026-12-18T16:47:38.649Z"
+    },
+    "Q0.40": {
+      "questionId": "Q0.40",
+      "title": "Month Name from Number",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.40-month-name-from-number",
+      "lastSolvedAt": "2026-12-18T16:48:50.405Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T16:47:38.649Z"
+  "lastSynced": "2026-12-18T16:48:50.405Z"
 }
