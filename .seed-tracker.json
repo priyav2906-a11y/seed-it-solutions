@@ -221,8 +221,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.152-average-of-array-elements",
       "lastSolvedAt": "2026-12-24T14:16:02.012Z"
+    },
+    "Q0.181": {
+      "questionId": "Q0.181",
+      "title": "Check Palindrome Number",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.181-check-palindrome-number",
+      "lastSolvedAt": "2026-12-25T10:44:35.805Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-24T14:16:02.012Z"
+  "lastSynced": "2026-12-25T10:44:35.805Z"
 }
