@@ -234,8 +234,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.181-check-palindrome-number",
       "lastSolvedAt": "2026-12-25T10:44:35.805Z"
+    },
+    "Q0.278": {
+      "questionId": "Q0.278",
+      "title": "Reverse Odd Length Words in Sentence",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.278-reverse-odd-length-words-in-sentence",
+      "lastSolvedAt": "2026-12-28T15:06:05.382Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-25T10:44:35.805Z"
+  "lastSynced": "2026-12-28T15:06:05.382Z"
 }
